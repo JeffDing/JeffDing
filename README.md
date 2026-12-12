@@ -24,7 +24,7 @@ Huawei Cloud Developer Group Contributors, Ascend Excellent Developer
 [test/quantization/core/test_backend_config.py](https://github.com/pytorch/pytorch/pull/200236)
 
 #### CANN Operator  
-[aclblasCrotg_Ascend950PR](https://atomgit.com/cann/ops-blas/pull/400)
+[aclblasCrotg_Ascend950PR](https://atomgit.com/cann/ops-blas/pull/400)  
 [aclblasCgemvBatched_Ascend950PR](https://atomgit.com/cann/ops-blas/pull/820)
   
 ![](https://github-readme-stats.vercel.app/api?username=JeffDing)
