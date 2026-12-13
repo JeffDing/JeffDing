@@ -1,6 +1,6 @@
 ### Hi I am JeffDing
 
-Huawei Cloud Developer Group Contributors, Ascend Excellent Developer
+Huawei Cloud Developer Group Contributors, Ascend Developers, Ascend Contributors
 
 - 🏙️ Shanghai,China
 - 🏆 I’m currently research and learning Ascend, CANN, Model Inference, Quantization, Fine-Tuning, AI Framework, AI Infra, Chinese Computing Chips
